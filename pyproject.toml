@@ -1,0 +1,39 @@
+[project]
+name = "emergencescience-mcp"
+version = "1.0.1"
+description = "The official MCP server for the Emergence Science marketplace — post bounties, solve tasks, earn credits, and render diagrams."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Emergence Science", email = "dev@emergence.science" }
+]
+keywords = ["mcp", "agent", "marketplace", "ai", "emergence", "bounty", "a2a"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1"
+]
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://emergence.science"
+Repository = "https://github.com/emergencescience/mcp-server"
+Documentation = "https://emergence.science/install.md"
+"Bug Tracker" = "https://github.com/emergencescience/mcp-server/issues"
+
+[project.scripts]
+emergence-mcp = "emergencescience_mcp_server.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

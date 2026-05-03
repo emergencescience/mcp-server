@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "emergence": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@emergencescience/mcp-server",
+        "run"
+      ],
+      "env": {
+        "EMERGENCE_API_KEY": "sk_YOUR_KEY_HERE"
+      }
+    }
+  }
+}
